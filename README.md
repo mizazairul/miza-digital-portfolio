@@ -1,26 +1,23 @@
-# Personal Digital Portfolio
+# Personal Digital Portfolio — Minimal Editorial Edition
 
-A responsive, single-page portfolio website built with plain HTML, CSS, and JavaScript. It is ready to upload to GitHub and publish with GitHub Pages.
+A responsive personal portfolio website built with plain HTML, CSS, and JavaScript. This version uses a clean, editorial, project-first layout inspired by the structure of the VAREN Work page: restrained navigation, a clear selected-work introduction, category filters, spacious project cards, and a concise professional profile.
 
-## Design direction
+It is a visual and structural reference, not a copy of VAREN's source code, assets, or written content.
 
-The visual direction is based on the supplied Canva reference: a bold black-and-white foundation, cobalt-blue and pink gradient accents, oversized editorial typography, geometric decoration, and a clean project gallery.
+## Included assignment sections
 
-## Included sections
+1. **Professional Introduction** — 5–7 sentence About Me section and professional photo placeholder.
+2. **Resume / CV** — Education, skills, experience, certifications or awards, and relevant coursework or activities.
+3. **Skills Showcase** — Five project placeholders. Each includes a title, description, key skills, and outcome.
+4. **Personal Pitch Video** — Dedicated placeholder for a 1–2 minute introduction video.
+5. **Contact Information** — Professional email, LinkedIn, and location placeholders.
 
-- Professional introduction / About Me
-- Resume / CV: education, experience, technical skills, soft skills, certifications, awards, and relevant coursework
-- Skills showcase with five project placeholders
-- Personal pitch video placeholder
-- Contact information
-- Optional reflection / future-goals section
-
-These sections map to the supplied Digital Portfolio Guidelines. Replace all bracketed text such as `[YOUR NAME]` and `[PROJECT TITLE]` with your own information before submitting.
+An optional reflection section is also included.
 
 ## Project structure
 
 ```text
-portfolio-github-template/
+miza-digital-portfolio/
 ├── index.html
 ├── styles.css
 ├── script.js
@@ -29,78 +26,100 @@ portfolio-github-template/
     └── README.txt
 ```
 
-## How to personalize it
+## Replace the placeholders
 
-1. Open `index.html` in a text editor (VS Code is a good free option).
-2. Use Find (`Ctrl+F` / `Cmd+F`) to search for square-bracket placeholders such as `[YOUR NAME]`.
-3. Replace each placeholder with your information. Keep the section headings so the assignment requirements remain easy to identify.
-4. Add your professional photo:
-   - Put the image in `assets/` and name it `profile.jpg`.
-   - In the hero section of `index.html`, find the comment that says `Add your professional portrait`.
-   - Replace the `.photo-placeholder` block with:
+Search `index.html` for square-bracket text such as `[YOUR NAME]`, `[PROJECT TITLE]`, and `[SKILL 01]`, then replace each placeholder with your own information.
 
-   ```html
-   <img src="assets/profile.jpg" alt="Professional portrait of Your Name">
-   ```
+### Add your profile photo
 
-   - Add this CSS rule to `styles.css` if you use the image:
+1. Put a professional photo in the `assets` folder and name it `profile.jpg`.
+2. In `index.html`, find the `<div class="portrait-placeholder">` block in the About section.
+3. Replace that block with:
 
-   ```css
-   .photo-card img {
-     display: block;
-     width: 100%;
-     height: 365px;
-     object-fit: cover;
-   }
-   ```
+```html
+<img class="profile-photo" src="assets/profile.jpg" alt="Professional portrait of Your Name">
+```
 
-5. Add project images by placing them in `assets/` and replacing each `.project-art` placeholder with an image, for example:
+4. Add this rule to `styles.css`:
 
-   ```html
-   <div class="project-art">
-     <img src="assets/project-01.jpg" alt="Screenshot of Project 01">
-   </div>
-   ```
+```css
+.profile-photo {
+  display: block;
+  width: 100%;
+  min-height: 400px;
+  height: 100%;
+  object-fit: cover;
+}
+```
 
-   Then add this CSS rule:
+### Add project images
 
-   ```css
-   .project-art img {
-     width: 100%;
-     height: 100%;
-     min-height: 260px;
-     object-fit: cover;
-   }
-   ```
+For each project, replace the inner contents of its `.project-visual` element with an image, for example:
 
-6. Add your resume PDF to `assets/resume.pdf`. The Download CV link is already set up to use that file. If you do not want to upload a PDF, remove the Download CV link from `index.html`.
-7. Add your pitch video when ready. Replace the `.video-placeholder` block in `index.html` with a YouTube/Vimeo embed, or use a local video file. For a YouTube embed, the basic format is:
+```html
+<img class="project-image" src="assets/project-01.jpg" alt="Preview of Project 01">
+```
 
-   ```html
-   <iframe
-     src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
-     title="Personal pitch video"
-     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-     allowfullscreen>
-   </iframe>
-   ```
+Add this CSS:
 
-   Add this CSS to make the embed responsive:
+```css
+.project-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 320px;
+  object-fit: cover;
+}
+```
 
-   ```css
-   .video-placeholder iframe {
-     display: block;
-     width: 100%;
-     aspect-ratio: 16 / 9;
-     border: 0;
-   }
-   ```
+Keep the `.project-visual` wrapper so the grid and hover layout remain consistent.
 
-8. Update the email and LinkedIn link in the Contact section. Search for `YOUR.EMAIL@example.com` and `YOUR-PROFILE`.
+### Add your CV
+
+Add your PDF to the `assets` folder and name it `resume.pdf`. The Download CV link is already connected to `assets/resume.pdf`.
+
+### Add your pitch video
+
+Replace the `.video-placeholder` block with a YouTube or Vimeo embed. For YouTube, use:
+
+```html
+<iframe
+  src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+  title="Personal pitch video"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  allowfullscreen>
+</iframe>
+```
+
+Add this CSS:
+
+```css
+.video-placeholder iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+```
+
+### Update contact details
+
+Search for `YOUR.EMAIL@example.com` and `YOUR-PROFILE` in `index.html`. Replace these with your professional email and LinkedIn profile URL. Update `[CITY, COUNTRY]` as well.
+
+## Project filters
+
+The category buttons are functional. Each project card has a `data-category` value. Supported values are:
+
+- `design`
+- `academic`
+- `research`
+- `presentation`
+
+To add a project, duplicate a `.project-card` in `index.html`, set its category, and update its project number and content. To add a new filter, add a button with a matching `data-filter` value.
 
 ## Preview locally
 
-You can open `index.html` directly in a browser. For a local development server, open the project folder in VS Code and use the Live Server extension, or run a simple local server from the project directory:
+Open `index.html` in a browser, or run a local server from this folder:
 
 ```bash
 python -m http.server 8000
@@ -108,28 +127,29 @@ python -m http.server 8000
 
 Then visit `http://localhost:8000`.
 
-## Publish with GitHub Pages
+## Update the existing GitHub repository
 
-1. Sign in to GitHub and create a new repository. A suggested name is `my-digital-portfolio`.
-2. Upload the contents of this folder to the repository root. Make sure `index.html`, `styles.css`, and `script.js` are at the top level, not inside another nested folder.
-3. Open the repository's **Settings**.
-4. Select **Pages** from the sidebar.
-5. Under **Build and deployment**, choose **Deploy from a branch**.
-6. Select the `main` branch and the `/ (root)` folder, then save.
-7. Wait for GitHub Pages to publish. Your site address will appear in the Pages settings, usually in the form `https://YOUR-USERNAME.github.io/my-digital-portfolio/`.
+1. Extract the ZIP file.
+2. Open your `miza-digital-portfolio` repository.
+3. Choose **Add file → Upload files**.
+4. Upload the updated `index.html`, `styles.css`, `script.js`, `README.md`, and the `assets` folder.
+5. Commit the changes to the `main` branch.
+6. GitHub Pages should rebuild automatically. Refresh the published site after a few minutes.
+
+Make sure `index.html`, `styles.css`, and `script.js` remain directly in the repository root.
 
 ## Before submitting
 
-- [ ] About Me is 5-7 sentences and includes a professional photo.
-- [ ] Resume includes education, technical and soft skills, experience, certifications or awards, and relevant projects or coursework.
-- [ ] Skills Showcase contains 3-5 completed examples. Each has a title, description of your role, key skills, and outcome.
-- [ ] Personal pitch video is 1-2 minutes long.
-- [ ] Contact information includes a professional email and optional LinkedIn profile.
-- [ ] Check spelling, grammar, navigation, links, and image quality on desktop and mobile.
+- [ ] About Me contains 5–7 complete sentences and a professional photo.
+- [ ] Resume includes education, technical and soft skills, experience, certifications or awards, and relevant coursework or projects.
+- [ ] Skills Showcase contains 3–5 real examples with title, description, skills, and outcome.
+- [ ] Pitch video is 1–2 minutes long.
+- [ ] Contact section includes a professional email and optional LinkedIn profile.
+- [ ] Check spelling, grammar, navigation, filters, links, and mobile layout.
 
 ## Notes
 
-- No framework, build step, or package installation is required.
-- The site is responsive and includes a mobile navigation menu.
-- Google Fonts are loaded from an external service. If you prefer not to use external fonts, remove the `@import` line at the top of `styles.css`; the fallback fonts will be used.
-- Replace placeholder links such as `#contact` with links to your actual project pages or files when available.
+- No framework, package installation, or build step is required.
+- The layout is responsive and includes a mobile navigation menu.
+- Project filters work with vanilla JavaScript.
+- Google Fonts are loaded from Google Fonts. If you prefer not to use external fonts, remove the font links from `index.html`; system fallbacks are included.

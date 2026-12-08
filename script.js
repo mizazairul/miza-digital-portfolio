@@ -1,11 +1,10 @@
 const menuButton = document.querySelector('.menu-toggle');
 const siteNav = document.querySelector('.site-nav');
-const progressBar = document.querySelector('#progress-bar');
 const yearLabel = document.querySelector('#current-year');
+const filterButtons = document.querySelectorAll('.filter-button');
+const projectCards = document.querySelectorAll('.project-card');
 
-if (yearLabel) {
-  yearLabel.textContent = new Date().getFullYear();
-}
+if (yearLabel) yearLabel.textContent = new Date().getFullYear();
 
 if (menuButton && siteNav) {
   menuButton.addEventListener('click', () => {
@@ -24,13 +23,19 @@ if (menuButton && siteNav) {
   });
 }
 
-function updateProgress() {
-  if (!progressBar) return;
-  const scrollable = document.documentElement.scrollHeight - window.innerHeight;
-  const progress = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
-  progressBar.style.width = `${Math.min(100, Math.max(0, progress))}%`;
-}
+filterButtons.forEach((button) => {
+  button.addEventListener('click', () => {
+    const filter = button.dataset.filter;
 
-window.addEventListener('scroll', updateProgress, { passive: true });
-window.addEventListener('resize', updateProgress);
-updateProgress();
+    filterButtons.forEach((item) => {
+      const active = item === button;
+      item.classList.toggle('is-active', active);
+      item.setAttribute('aria-pressed', String(active));
+    });
+
+    projectCards.forEach((card) => {
+      const visible = filter === 'all' || card.dataset.category === filter;
+      card.hidden = !visible;
+    });
+  });
+});
