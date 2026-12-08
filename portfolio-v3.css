@@ -41,10 +41,10 @@ button { font: inherit; }
 .hero h1 em { color: var(--lime); font-style: normal; }
 .orbit-tag { position: absolute; top: -26px; right: 16%; transform: rotate(8deg); color: var(--ink); background: var(--lime); border: 0; }
 .burst { position: absolute; z-index: 2; display: grid; place-items: center; width: 94px; height: 94px; padding: 10px; clip-path: polygon(50% 0%,60% 12%,74% 4%,79% 19%,95% 18%,91% 34%,100% 50%,88% 61%,96% 77%,79% 80%,75% 96%,60% 89%,50% 100%,39% 88%,23% 96%,20% 80%,4% 76%,12% 60%,0% 50%,12% 38%,4% 22%,21% 20%,25% 4%,40% 12%); font-size: 11px; font-weight: 800; line-height: 1.05; text-align: center; }
-.burst-pink { top: -28px; left: 10%; color: var(--white); background: var(--pink); transform: rotate(-12deg); }
+.burst-pink-01 { top: -28px; left: 10%; color: var(--white); background: var(--pink); transform: rotate(-12deg); }
 .burst-orange { top: -26px; right: 9%; width: 105px; height: 105px; border-radius: 50%; clip-path: none; color: var(--white); background: var(--orange); transform: rotate(12deg); }
 .hero-bottom { width: min(900px, 100%); display: grid; grid-template-columns: 100px 1fr 100px; align-items: center; gap: 28px; margin: 34px auto 20px; }
-.burst-white { position: static; width: 86px; height: 86px; color: var(--ink); background: var(--white); transform: rotate(-8deg); }
+.burst-pink-02 { position: static; width: 86px; height: 86px; color: var(--ink); background: var(--pink); transform: rotate(-8deg); }
 .burst-cyan { position: static; width: 88px; height: 88px; color: var(--ink); background: var(--cyan); border-radius: 50%; clip-path: none; transform: rotate(8deg); }
 .hero-intro { max-width: 560px; margin: 0; color: rgba(255,255,255,.88); font-size: 14px; line-height: 1.7; text-align: center; }
 .hero-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
