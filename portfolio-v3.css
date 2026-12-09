@@ -106,11 +106,10 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--lime); outline-
 .about-section { background: var(--white); }
 .about-layout { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(40px, 8vw, 110px); padding-top: 60px; align-items: center; }
 .profile-frame { max-width: 370px; }
-.profile-placeholder { position: relative; display: grid; place-items: center; aspect-ratio: 4 / 5; border-radius: 26px; color: var(--white); background: var(--purple); overflow: hidden; }
-.profile-placeholder::before { position: absolute; inset: 0; content: ""; opacity: .22; background-image: linear-gradient(rgba(255,255,255,.4) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.4) 1px, transparent 1px); background-size: 22px 22px; }
-.profile-placeholder span { position: relative; font-family: var(--display); font-size: 54px; font-weight: 900; line-height: .85; text-align: center; }
-.profile-placeholder i { position: absolute; right: 22px; bottom: 18px; color: var(--lime); font-size: 52px; font-style: normal; }
-.profile-frame > p { margin: 12px 0 0; font-size: 10px; font-weight: 800; letter-spacing: 1px; }
+.profile-photo { width: 100%; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 26px; background: var(--purple); }
+.profile-photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.about-copy .eyebrow strong { font-weight: 900; }
+.about-lead { max-width: 650px; margin: 0 0 18px; color: var(--ink); font-size: clamp(18px, 2vw, 23px); font-weight: 800; line-height: 1.45; }
 .about-copy h2 { margin-bottom: 24px; font-size: clamp(56px, 7vw, 88px); }
 .about-copy h2 span { color: var(--purple); }
 .about-instructions { max-width: 650px; margin: 0; color: #666176; font-size: 14px; line-height: 1.8; }
@@ -201,7 +200,6 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--lime); outline-
   .marquee-track { gap: 25px; font-size: 54px; }
   .about-layout { grid-template-columns: 1fr; gap: 34px; padding-top: 35px; }
   .profile-frame { width: min(280px, 85%); margin: 0 auto; }
-  .profile-placeholder span { font-size: 48px; }
   .about-facts { gap: 10px; }
   .about-facts b { font-size: 8px; }
   .about-facts p { font-size: 9px; }
