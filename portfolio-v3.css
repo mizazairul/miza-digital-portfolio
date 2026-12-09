@@ -136,6 +136,11 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--lime); outline-
 .skill-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 9px; }
 .skill-tags span { padding: 7px 10px; border: 1px solid rgba(23,21,46,.25); border-radius: 99px; font-size: 10px; }
 .resume-block-wide { grid-column: 1 / -1; min-height: 145px; }
+.resume-summary { max-width: 900px; margin: 0; color: #6a6678; font-size: 14px; line-height: 1.75; }
+.resume-bullets { margin: 8px 0 0; padding-left: 18px; color: #6a6678; font-size: 11px; line-height: 1.65; }
+.resume-bullets li { margin: 4px 0; }
+.resume-contact { display: flex; flex-wrap: wrap; gap: 12px 24px; color: #6a6678; font-size: 12px; }
+.resume-contact a { text-decoration: underline; text-underline-offset: 3px; }
 .pitch-section { color: var(--white); background: var(--ink); }
 .pitch-section .section-kicker { border-color: rgba(255,255,255,.22); }
 .pitch-section .eyebrow { color: var(--lime); }
