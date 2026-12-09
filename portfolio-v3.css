@@ -25,17 +25,17 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--lime); outline-
 .brand-mark { color: var(--lime); font-size: 25px; line-height: 1; }
 .brand-name { font-family: var(--display); font-size: 25px; font-weight: 900; letter-spacing: 2px; }
 .brand-name span, .footer-wordmark span { color: var(--lime); }
-.nav-links { display: flex; align-items: center; gap: clamp(12px, 2vw, 24px); font-size: 12px; font-weight: 700; }
+.nav-links { display: flex; align-items: center; gap: clamp(12px, 2vw, 24px); font-size: 16px; font-weight: 700; }
 .nav-links a { transition: color .2s ease; }
 .nav-links a:hover, .nav-links a:focus-visible { color: var(--lime); }
-.nav-cta { display: inline-flex; align-items: center; gap: 12px; padding: 12px 18px; border-radius: 99px; color: var(--ink) !important; background: var(--paper); white-space: nowrap; }
+.nav-cta { display: inline-flex; align-items: center; gap: 12px; padding: 12px 18px; border-radius: 99px; color: var(--ink) !important; background: var(--paper); font-size: 16px; white-space: nowrap; }
 .nav-cta span { color: var(--purple); font-size: 17px; }
 .menu-toggle { display: none; border: 0; background: transparent; color: white; }
 .hero { position: relative; min-height: 790px; padding: 130px 24px 70px; overflow: hidden; color: var(--white); background: var(--purple); }
 .hero-grid { position: absolute; inset: 0; opacity: .22; pointer-events: none; background-image: linear-gradient(rgba(255,255,255,.22) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.22) 1px, transparent 1px); background-size: 26px 26px; mask-image: linear-gradient(to bottom, black, transparent 95%); }
 .hero-inner { position: relative; width: min(1160px, 100%); min-height: 590px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; justify-content: center; }
 .hero-topline { width: 100%; display: flex; justify-content: center; gap: 12px; margin-bottom: 24px; }
-.status-pill, .location-pill { display: inline-flex; align-items: center; padding: 9px 15px; border: 1px solid rgba(255,255,255,.25); border-radius: 99px; background: rgba(35, 23, 180, .38); font-size: 10px; font-weight: 800; letter-spacing: 1.2px; }
+.status-pill, .location-pill { display: inline-flex; align-items: center; padding: 9px 15px; border: 1px solid rgba(255,255,255,.25); border-radius: 99px; background: rgba(35, 23, 180, .38); font-size: 16px; font-weight: 800; letter-spacing: 1.2px; }
 .status-dot, .caption-dot { width: 8px; height: 8px; margin-right: 8px; display: inline-block; border-radius: 50%; background: var(--lime); box-shadow: 0 0 0 4px rgba(198,255,0,.14); }
 .hero-title-wrap { position: relative; width: 100%; text-align: center; }
 .hero h1 { max-width: 1020px; margin: 0 auto; font-family: var(--display); font-size: clamp(64px, 10vw, 142px); font-weight: 900; line-height: .82; letter-spacing: -2px; text-transform: uppercase; }
@@ -47,13 +47,13 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--lime); outline-
 .burst-white { position: static; width: 86px; height: 86px; color: var(--ink); background: var(--pink); transform: rotate(-8deg); transform-origin: center; animation: starburst-spin-bottom 20s linear infinite; }
 .burst-cyan { position: static; width: 88px; height: 88px; color: var(--ink); background: var(--cyan); border-radius: 50%; clip-path: none; transform: rotate(8deg); transform-origin: center; animation: circle-breathe-cyan 4.6s ease-in-out infinite; }
 .hero-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
-.button { display: inline-flex; align-items: center; justify-content: center; gap: 18px; min-height: 48px; padding: 0 22px; border: 1px solid transparent; border-radius: 99px; font-size: 12px; font-weight: 800; transition: transform .2s ease, box-shadow .2s ease; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 18px; min-height: 48px; padding: 0 22px; border: 1px solid transparent; border-radius: 99px; font-size: 16px; font-weight: 800; transition: transform .2s ease, box-shadow .2s ease; }
 .button:hover { transform: translateY(-3px); box-shadow: 0 8px 18px rgba(0,0,0,.12); }
 .button span { font-size: 17px; }
 .button-lime { color: var(--ink); background: var(--lime); }
 .button-light { color: var(--ink); background: var(--white); }
 .button-dark { color: var(--white); background: var(--ink); }
-.hero-caption { margin-top: 30px; padding: 9px 18px; border: 1px solid rgba(255,255,255,.22); border-radius: 99px; color: rgba(255,255,255,.82); font-size: 9px; font-weight: 800; letter-spacing: 1.3px; }
+.hero-caption { margin-top: 30px; padding: 9px 18px; border: 1px solid rgba(255,255,255,.22); border-radius: 99px; color: rgba(255,255,255,.82); font-size: 16px; font-weight: 800; letter-spacing: 1.3px; }
 .caption-dot { width: 6px; height: 6px; }
 .section-pad { padding: 100px max(24px, calc((100vw - 1160px) / 2)); }
 .work-section { background: var(--paper); }
@@ -172,7 +172,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--lime); outline-
   .hero { min-height: 730px; padding: 112px 20px 55px; }
   .hero-inner { min-height: 560px; }
   .hero-topline { flex-wrap: wrap; gap: 7px; margin-bottom: 32px; }
-  .status-pill, .location-pill { padding: 8px 11px; font-size: 8px; }
+  .status-pill, .location-pill { padding: 8px 11px; font-size: 16px; }
   .hero h1 { font-size: clamp(55px, 13.5vw, 94px); letter-spacing: -1px; line-height: .88; }
   .burst { width: 68px; height: 68px; font-size: 8px; }
   .burst-pink { top: -58px; left: 1%; }
@@ -181,7 +181,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--lime); outline-
   .hero-bottom { width: min(100%, 420px); display: flex; justify-content: space-between; gap: 0; margin: 30px auto 22px; }
   .burst-white, .burst-cyan { width: 58px; height: 58px; font-size: 0; }
   .hero-intro { font-size: 11px; line-height: 1.55; }
-  .hero-caption { font-size: 7px; letter-spacing: .8px; }
+  .hero-caption { font-size: 16px; letter-spacing: .8px; }
   .section-pad { padding: 70px 20px; }
   .section-kicker { font-size: 8px; letter-spacing: .7px; }
   .section-heading-row { grid-template-columns: 1fr; gap: 18px; padding: 35px 0 26px; }
@@ -223,7 +223,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--lime); outline-
   .hero h1 { font-size: 52px; }
   .hero-bottom { width: min(100%, 340px); }
   .burst-white, .burst-cyan { width: 48px; height: 48px; font-size: 0; }
-  .status-pill, .location-pill { font-size: 7px; }
+  .status-pill, .location-pill { font-size: 16px; }
   .section-kicker { flex-direction: column; gap: 6px; }
 }
 
