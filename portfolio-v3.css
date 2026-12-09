@@ -289,3 +289,33 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--lime); outline-
   .project-card:last-child { grid-column: auto; }
   .project-visual--media { height: 245px; min-height: 245px; }
 }
+
+
+/* Global readable text size across all portfolio sections */
+.eyebrow,
+.section-kicker,
+.section-lead,
+.filter-button,
+.project-type,
+.project-visual > span:not(.image-placeholder-icon),
+.project-visual small,
+.project-card-title p,
+.project-details p,
+.project-note,
+.about-instructions,
+.about-facts b,
+.about-facts p,
+.text-link,
+.resume-entry b,
+.skill-group b,
+.resume-entry p,
+.resume-block-wide > p,
+.skill-tags span,
+.resume-summary,
+.resume-bullets,
+.resume-contact,
+.footer-about p,
+.hero-intro,
+.orbit-tag {
+  font-size: 16px;
+}
