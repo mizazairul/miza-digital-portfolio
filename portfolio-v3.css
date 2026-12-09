@@ -93,9 +93,10 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--lime); outline-
 .project-card-title { padding: 16px 4px 4px; }
 .project-card-title h3 { margin: 0 0 5px; font-family: var(--display); font-size: clamp(32px, 4vw, 48px); font-weight: 900; line-height: .95; text-transform: uppercase; }
 .project-card-title p { margin: 0; font-size: 10px; opacity: .72; }
-.project-details { display: grid; gap: 7px; margin: 14px 4px 2px; padding-top: 13px; border-top: 1px solid rgba(23,21,46,.2); }
-.project-details p { margin: 0; font-size: 11px; line-height: 1.5; }
-.project-details b { display: inline-block; min-width: 82px; font-weight: 800; }
+.project-details { display: grid; gap: 16px; margin: 16px 4px 2px; padding-top: 16px; border-top: 1px solid rgba(23,21,46,.2); }
+.project-detail-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); column-gap: 16px; align-items: start; font-size: 16px; line-height: 1.55; }
+.project-detail-row b { font-weight: 800; }
+.project-detail-row span { min-width: 0; overflow-wrap: anywhere; }
 .project-card[hidden] { display: none; }
 .project-note { margin: 18px 0 0; color: #716c80; font-size: 10px; }
 .marquee-band { padding: 18px 0; overflow: hidden; color: var(--purple); background: #d8d0ff; }
@@ -202,7 +203,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--lime); outline-
   .project-number { font-size: 32px; }
   .project-arrow { width: 36px; height: 36px; }
   .project-card-title h3 { font-size: 39px; }
-  .project-details p { font-size: 10px; }
+  .project-detail-row { grid-template-columns: 105px minmax(0, 1fr); column-gap: 12px; }
   .marquee-band { padding: 13px 0; }
   .marquee-track { gap: 25px; font-size: 54px; }
   .about-layout { grid-template-columns: 1fr; gap: 34px; padding-top: 35px; }
@@ -317,4 +318,11 @@ footer .footer-column b,
 footer .footer-bottom,
 footer .footer-bottom a {
   font-size: 16px !important;
+}
+
+
+/* Project detail rows: clear label/value columns at every screen size */
+@media (max-width: 380px) {
+  .project-detail-row { grid-template-columns: 92px minmax(0, 1fr); column-gap: 10px; }
+  .project-details { gap: 13px; }
 }
