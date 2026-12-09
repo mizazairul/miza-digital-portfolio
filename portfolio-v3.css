@@ -99,9 +99,10 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--lime); outline-
 .project-card[hidden] { display: none; }
 .project-note { margin: 18px 0 0; color: #716c80; font-size: 10px; }
 .marquee-band { padding: 18px 0; overflow: hidden; color: var(--purple); background: #d8d0ff; }
-.marquee-track { display: flex; align-items: center; justify-content: space-around; gap: 42px; width: max-content; min-width: 100%; animation: marquee 28s linear infinite; font-family: var(--display); font-size: clamp(50px, 8vw, 100px); font-weight: 900; line-height: 1; white-space: nowrap; }
-.marquee-track b { font-family: var(--body); font-size: .55em; }
-@keyframes marquee { to { transform: translateX(-35%); } }
+.marquee-track { display: flex; align-items: center; width: max-content; animation: marquee 28s linear infinite; will-change: transform; font-family: var(--display); font-size: clamp(50px, 8vw, 100px); font-weight: 900; line-height: 1; white-space: nowrap; }
+.marquee-group { display: flex; flex: 0 0 auto; align-items: center; gap: 42px; padding-right: 42px; }
+.marquee-group b { flex: 0 0 auto; font-family: var(--body); font-size: .55em; }
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 .about-section { background: var(--white); }
 .about-layout { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(40px, 8vw, 110px); padding-top: 60px; align-items: center; }
 .profile-frame { max-width: 370px; }
