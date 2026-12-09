@@ -140,11 +140,8 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--lime); outline-
 .pitch-layout { display: grid; grid-template-columns: .9fr 1.1fr; align-items: center; gap: 60px; padding-top: 55px; }
 .pitch-layout h2 { font-size: clamp(65px, 8vw, 104px); }
 .pitch-layout h2 span { color: var(--lime); }
-.pitch-copy { max-width: 420px; margin: 25px 0 0; color: rgba(255,255,255,.7); font-size: 13px; line-height: 1.7; }
-.video-placeholder { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 330px; border: 1px dashed rgba(255,255,255,.45); border-radius: 24px; background: linear-gradient(135deg, rgba(81,64,245,.75), rgba(255,117,200,.25)); text-align: center; }
-.play-button { display: grid; place-items: center; width: 68px; height: 68px; margin-bottom: 15px; padding-left: 4px; border-radius: 50%; color: var(--ink); background: var(--lime); font-size: 21px; }
-.video-placeholder > span { font-size: 12px; font-weight: 900; letter-spacing: 1px; }
-.video-placeholder small { margin-top: 8px; color: rgba(255,255,255,.7); font-size: 10px; }
+.video-placeholder.video-embed { position: relative; display: block; width: 100%; min-height: 0; aspect-ratio: 16 / 9; overflow: hidden; padding: 0; border: 0; border-radius: 24px; background: #090816; }
+.video-placeholder.video-embed iframe { display: block; width: 100%; height: 100%; border: 0; }
 .contact-section { position: relative; overflow: hidden; background: var(--lime); }
 .contact-section .eyebrow { color: rgba(23,21,46,.65); }
 .contact-section h2 { max-width: 1000px; font-size: clamp(58px, 9vw, 116px); }
